@@ -1,0 +1,44 @@
+{
+ "negative": [
+  "nên",
+  "chưa",
+  "cần",
+  "không",
+  "khó",
+  "quá",
+  "ít",
+  "hơi",
+  "hơn",
+  "nghỉ",
+  "thiếu",
+  "khó hiểu"
+ ],
+ "neutral": [
+  ".",
+  "có .",
+  "không có",
+  "viên .",
+  "!",
+  "dung ôn",
+  "dạy .",
+  "tra thường",
+  "đạt .",
+  "thừa",
+  "không nhàm",
+  "giống"
+ ],
+ "positive": [
+  "rất",
+  "tốt",
+  "vui",
+  "dễ",
+  "nhiệt",
+  "tình",
+  "hay .",
+  ",",
+  "hay",
+  "tận",
+  "giúp",
+  "dễ hiểu"
+ ]
+}

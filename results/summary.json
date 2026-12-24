@@ -1,0 +1,1107 @@
+{
+ "best_classic": "Linear SVM, words",
+ "tests": {
+  "TextCNN seed 0 vs Linear SVM, words": {
+   "only_a": 86,
+   "only_b": 142,
+   "p": 0.00025305500503534147,
+   "difference": -0.030761462943840967,
+   "low": -0.056691853942335946,
+   "high": -0.00560744892341781
+  },
+  "TextCNN seed 1 vs Linear SVM, words": {
+   "only_a": 70,
+   "only_b": 146,
+   "p": 2.5404383949854175e-07,
+   "difference": -0.03502844573754993,
+   "low": -0.06075488491601321,
+   "high": -0.00955449880180839
+  },
+  "TextCNN seed 2 vs Linear SVM, words": {
+   "only_a": 75,
+   "only_b": 101,
+   "p": 0.059196151400624855,
+   "difference": -0.004217500853511469,
+   "low": -0.02641315256616151,
+   "high": 0.019224673516966894
+  },
+  "BiGRU + attention seed 0 vs Linear SVM, words": {
+   "only_a": 122,
+   "only_b": 94,
+   "p": 0.0659436118214457,
+   "difference": 0.027293348810414564,
+   "low": 0.0031083353804021606,
+   "high": 0.05156977500160075
+  },
+  "BiGRU + attention seed 1 vs Linear SVM, words": {
+   "only_a": 98,
+   "only_b": 111,
+   "p": 0.4065658208520832,
+   "difference": -0.006132695256938159,
+   "low": -0.031183109367785105,
+   "high": 0.017748008798221408
+  },
+  "BiGRU + attention seed 2 vs Linear SVM, words": {
+   "only_a": 100,
+   "only_b": 84,
+   "p": 0.26875982532444,
+   "difference": 0.014947282576764254,
+   "low": -0.007982001895616583,
+   "high": 0.038724007461021295
+  }
+ },
+ "slices": {
+  "1-5 words": {
+   "sentences": 310,
+   "Linear SVM, words": 0.8516129032258064,
+   "BiGRU": 0.832258064516129
+  },
+  "6-15 words": {
+   "sentences": 1878,
+   "Linear SVM, words": 0.8956336528221512,
+   "BiGRU": 0.9036208732694355
+  },
+  "16+ words": {
+   "sentences": 978,
+   "Linear SVM, words": 0.9028629856850716,
+   "BiGRU": 0.9100204498977505
+  },
+  "contains \"nhưng\" (but)": {
+   "sentences": 121,
+   "Linear SVM, words": 0.8099173553719008,
+   "BiGRU": 0.8099173553719008
+  },
+  "without \"nhưng\"": {
+   "sentences": 3045,
+   "Linear SVM, words": 0.89688013136289,
+   "BiGRU": 0.9021346469622332
+  }
+ },
+ "all_wrong": {
+  "count": 113,
+  "by_label": [
+   11,
+   49,
+   53
+  ],
+  "rows": [
+   {
+    "test_row": 6,
+    "label": "positive",
+    "votes": [
+     0,
+     14,
+     0
+    ]
+   },
+   {
+    "test_row": 12,
+    "label": "positive",
+    "votes": [
+     13,
+     1,
+     0
+    ]
+   },
+   {
+    "test_row": 27,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 45,
+    "label": "positive",
+    "votes": [
+     8,
+     6,
+     0
+    ]
+   },
+   {
+    "test_row": 55,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 57,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 121,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 123,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 157,
+    "label": "negative",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 214,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 247,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 436,
+    "label": "negative",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 439,
+    "label": "neutral",
+    "votes": [
+     11,
+     0,
+     3
+    ]
+   },
+   {
+    "test_row": 458,
+    "label": "neutral",
+    "votes": [
+     2,
+     0,
+     12
+    ]
+   },
+   {
+    "test_row": 486,
+    "label": "positive",
+    "votes": [
+     0,
+     14,
+     0
+    ]
+   },
+   {
+    "test_row": 488,
+    "label": "neutral",
+    "votes": [
+     1,
+     0,
+     13
+    ]
+   },
+   {
+    "test_row": 495,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 529,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 533,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 585,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 670,
+    "label": "positive",
+    "votes": [
+     1,
+     13,
+     0
+    ]
+   },
+   {
+    "test_row": 699,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 726,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 746,
+    "label": "positive",
+    "votes": [
+     5,
+     9,
+     0
+    ]
+   },
+   {
+    "test_row": 752,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 788,
+    "label": "positive",
+    "votes": [
+     3,
+     11,
+     0
+    ]
+   },
+   {
+    "test_row": 789,
+    "label": "negative",
+    "votes": [
+     0,
+     13,
+     1
+    ]
+   },
+   {
+    "test_row": 792,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 803,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 805,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 845,
+    "label": "neutral",
+    "votes": [
+     12,
+     0,
+     2
+    ]
+   },
+   {
+    "test_row": 854,
+    "label": "positive",
+    "votes": [
+     0,
+     14,
+     0
+    ]
+   },
+   {
+    "test_row": 867,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 868,
+    "label": "positive",
+    "votes": [
+     8,
+     6,
+     0
+    ]
+   },
+   {
+    "test_row": 871,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 880,
+    "label": "neutral",
+    "votes": [
+     9,
+     0,
+     5
+    ]
+   },
+   {
+    "test_row": 883,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 909,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 931,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 944,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 971,
+    "label": "neutral",
+    "votes": [
+     1,
+     0,
+     13
+    ]
+   },
+   {
+    "test_row": 1078,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1085,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 1107,
+    "label": "neutral",
+    "votes": [
+     1,
+     0,
+     13
+    ]
+   },
+   {
+    "test_row": 1111,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1201,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 1217,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1254,
+    "label": "positive",
+    "votes": [
+     1,
+     13,
+     0
+    ]
+   },
+   {
+    "test_row": 1306,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1335,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1338,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1359,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1363,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1408,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1427,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 1450,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 1482,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1485,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1487,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1511,
+    "label": "positive",
+    "votes": [
+     0,
+     14,
+     0
+    ]
+   },
+   {
+    "test_row": 1514,
+    "label": "positive",
+    "votes": [
+     13,
+     1,
+     0
+    ]
+   },
+   {
+    "test_row": 1527,
+    "label": "negative",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 1555,
+    "label": "neutral",
+    "votes": [
+     7,
+     0,
+     7
+    ]
+   },
+   {
+    "test_row": 1624,
+    "label": "neutral",
+    "votes": [
+     3,
+     0,
+     11
+    ]
+   },
+   {
+    "test_row": 1665,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1677,
+    "label": "negative",
+    "votes": [
+     0,
+     13,
+     1
+    ]
+   },
+   {
+    "test_row": 1768,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1780,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1806,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1813,
+    "label": "positive",
+    "votes": [
+     11,
+     3,
+     0
+    ]
+   },
+   {
+    "test_row": 1818,
+    "label": "positive",
+    "votes": [
+     7,
+     7,
+     0
+    ]
+   },
+   {
+    "test_row": 1849,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 1910,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1947,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1952,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 1956,
+    "label": "neutral",
+    "votes": [
+     5,
+     0,
+     9
+    ]
+   },
+   {
+    "test_row": 2015,
+    "label": "negative",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 2027,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2049,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 2073,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2172,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2264,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2290,
+    "label": "negative",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 2317,
+    "label": "neutral",
+    "votes": [
+     11,
+     0,
+     3
+    ]
+   },
+   {
+    "test_row": 2337,
+    "label": "neutral",
+    "votes": [
+     12,
+     0,
+     2
+    ]
+   },
+   {
+    "test_row": 2355,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2369,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2391,
+    "label": "positive",
+    "votes": [
+     13,
+     1,
+     0
+    ]
+   },
+   {
+    "test_row": 2396,
+    "label": "negative",
+    "votes": [
+     0,
+     5,
+     9
+    ]
+   },
+   {
+    "test_row": 2447,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2456,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2461,
+    "label": "neutral",
+    "votes": [
+     3,
+     0,
+     11
+    ]
+   },
+   {
+    "test_row": 2470,
+    "label": "negative",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 2473,
+    "label": "negative",
+    "votes": [
+     0,
+     14,
+     0
+    ]
+   },
+   {
+    "test_row": 2546,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2572,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 2606,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 2621,
+    "label": "positive",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2629,
+    "label": "neutral",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 2677,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2752,
+    "label": "positive",
+    "votes": [
+     13,
+     1,
+     0
+    ]
+   },
+   {
+    "test_row": 2796,
+    "label": "neutral",
+    "votes": [
+     1,
+     0,
+     13
+    ]
+   },
+   {
+    "test_row": 2875,
+    "label": "neutral",
+    "votes": [
+     2,
+     0,
+     12
+    ]
+   },
+   {
+    "test_row": 2889,
+    "label": "positive",
+    "votes": [
+     3,
+     11,
+     0
+    ]
+   },
+   {
+    "test_row": 2899,
+    "label": "neutral",
+    "votes": [
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "test_row": 2997,
+    "label": "positive",
+    "votes": [
+     5,
+     9,
+     0
+    ]
+   },
+   {
+    "test_row": 2999,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 3021,
+    "label": "neutral",
+    "votes": [
+     2,
+     0,
+     12
+    ]
+   },
+   {
+    "test_row": 3078,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 3084,
+    "label": "negative",
+    "votes": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "test_row": 3095,
+    "label": "neutral",
+    "votes": [
+     7,
+     0,
+     7
+    ]
+   },
+   {
+    "test_row": 3105,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "test_row": 3165,
+    "label": "neutral",
+    "votes": [
+     13,
+     0,
+     1
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "size": 500,
+  "seed": 0,
+  "model": "Linear SVM",
+  "macro_f1": 0.6255904514550844
+ },
+ {
+  "size": 500,
+  "seed": 0,
+  "model": "TextCNN",
+  "macro_f1": 0.6281213695794521
+ },
+ {
+  "size": 500,
+  "seed": 1,
+  "model": "Linear SVM",
+  "macro_f1": 0.6215254423301885
+ },
+ {
+  "size": 500,
+  "seed": 1,
+  "model": "TextCNN",
+  "macro_f1": 0.6476689550460852
+ },
+ {
+  "size": 500,
+  "seed": 2,
+  "model": "Linear SVM",
+  "macro_f1": 0.6276023244239147
+ },
+ {
+  "size": 500,
+  "seed": 2,
+  "model": "TextCNN",
+  "macro_f1": 0.6062866759306086
+ },
+ {
+  "size": 1000,
+  "seed": 0,
+  "model": "Linear SVM",
+  "macro_f1": 0.6540201267248823
+ },
+ {
+  "size": 1000,
+  "seed": 0,
+  "model": "TextCNN",
+  "macro_f1": 0.6584884934789494
+ },
+ {
+  "size": 1000,
+  "seed": 1,
+  "model": "Linear SVM",
+  "macro_f1": 0.6678830692238158
+ },
+ {
+  "size": 1000,
+  "seed": 1,
+  "model": "TextCNN",
+  "macro_f1": 0.6616549703043594
+ },
+ {
+  "size": 1000,
+  "seed": 2,
+  "model": "Linear SVM",
+  "macro_f1": 0.6557343124859523
+ },
+ {
+  "size": 1000,
+  "seed": 2,
+  "model": "TextCNN",
+  "macro_f1": 0.6551451631685379
+ },
+ {
+  "size": 2000,
+  "seed": 0,
+  "model": "Linear SVM",
+  "macro_f1": 0.6891091728524357
+ },
+ {
+  "size": 2000,
+  "seed": 0,
+  "model": "TextCNN",
+  "macro_f1": 0.6981810140183246
+ },
+ {
+  "size": 2000,
+  "seed": 1,
+  "model": "Linear SVM",
+  "macro_f1": 0.6924700474178483
+ },
+ {
+  "size": 2000,
+  "seed": 1,
+  "model": "TextCNN",
+  "macro_f1": 0.6873673744204627
+ },
+ {
+  "size": 2000,
+  "seed": 2,
+  "model": "Linear SVM",
+  "macro_f1": 0.6700045906216624
+ },
+ {
+  "size": 2000,
+  "seed": 2,
+  "model": "TextCNN",
+  "macro_f1": 0.6909063785243985
+ },
+ {
+  "size": 4000,
+  "seed": 0,
+  "model": "Linear SVM",
+  "macro_f1": 0.7197543682486335
+ },
+ {
+  "size": 4000,
+  "seed": 0,
+  "model": "TextCNN",
+  "macro_f1": 0.7054393962438441
+ },
+ {
+  "size": 4000,
+  "seed": 1,
+  "model": "Linear SVM",
+  "macro_f1": 0.7122631947275745
+ },
+ {
+  "size": 4000,
+  "seed": 1,
+  "model": "TextCNN",
+  "macro_f1": 0.684811170728552
+ },
+ {
+  "size": 4000,
+  "seed": 2,
+  "model": "Linear SVM",
+  "macro_f1": 0.7050287884102594
+ },
+ {
+  "size": 4000,
+  "seed": 2,
+  "model": "TextCNN",
+  "macro_f1": 0.6955837590740616
+ },
+ {
+  "size": 8000,
+  "seed": 0,
+  "model": "Linear SVM",
+  "macro_f1": 0.7334343672549335
+ },
+ {
+  "size": 8000,
+  "seed": 0,
+  "model": "TextCNN",
+  "macro_f1": 0.7169679183223466
+ },
+ {
+  "size": 8000,
+  "seed": 1,
+  "model": "Linear SVM",
+  "macro_f1": 0.7439750560325961
+ },
+ {
+  "size": 8000,
+  "seed": 1,
+  "model": "TextCNN",
+  "macro_f1": 0.7273779466329948
+ },
+ {
+  "size": 8000,
+  "seed": 2,
+  "model": "Linear SVM",
+  "macro_f1": 0.734481774750126
+ },
+ {
+  "size": 8000,
+  "seed": 2,
+  "model": "TextCNN",
+  "macro_f1": 0.7245010776051525
+ },
+ {
+  "size": 11426,
+  "seed": 0,
+  "model": "Linear SVM",
+  "macro_f1": 0.7510539199524242
+ },
+ {
+  "size": 11426,
+  "seed": 0,
+  "model": "TextCNN",
+  "macro_f1": 0.736392925155962
+ },
+ {
+  "size": 11426,
+  "seed": 1,
+  "model": "Linear SVM",
+  "macro_f1": 0.7510539199524242
+ },
+ {
+  "size": 11426,
+  "seed": 1,
+  "model": "TextCNN",
+  "macro_f1": 0.7411848935692186
+ },
+ {
+  "size": 11426,
+  "seed": 2,
+  "model": "Linear SVM",
+  "macro_f1": 0.7510539199524242
+ },
+ {
+  "size": 11426,
+  "seed": 2,
+  "model": "TextCNN",
+  "macro_f1": 0.7323216433914975
+ }
+]

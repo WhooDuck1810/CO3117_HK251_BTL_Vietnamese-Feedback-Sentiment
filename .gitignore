@@ -1,0 +1,6 @@
+data/
+__pycache__/
+.pytest_cache/
+*.pt
+venv/
+results/log_*.txt
